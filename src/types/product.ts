@@ -22,6 +22,7 @@ export type ProductCardProps = {
 
 export type RiyalPriceProps = {
   amount: number;
+  className?: string;
 };
 
 export type ProductDetailsProps = {

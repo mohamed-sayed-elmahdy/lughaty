@@ -1,10 +1,18 @@
 import Link from "next/link";
+import type { BrandLogoProps } from "@/types/app";
 
-export function BrandLogo() {
+export function BrandLogo({ compact = false, inverted = false }: BrandLogoProps) {
   return (
-    <Link className="brand" href="/" aria-label="لغتي - الصفحة الرئيسية">
-      <span className="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 52 52">
+    <Link
+      className="inline-flex shrink-0 items-center gap-[9px] max-[280px]:gap-1"
+      href="/"
+      aria-label="لغتي - الصفحة الرئيسية"
+    >
+      <span
+        className={`grid place-items-center text-palette-teal ${compact ? "h-10 w-10" : "h-12 w-12 max-[760px]:h-[42px] max-[760px]:w-[42px]"} max-[280px]:h-9 max-[280px]:w-9`}
+        aria-hidden="true"
+      >
+        <svg className="h-full w-full" viewBox="0 0 52 52">
           <path
             d="M7 13.5c6.8-2.6 13-1.6 19 2.5v24c-6-4-12.2-5.1-19-2.5v-24Z"
             fill="var(--palette-teal)"
@@ -34,9 +42,15 @@ export function BrandLogo() {
           />
         </svg>
       </span>
-      <span className="brand-word">
+      <span
+        className={`grid font-black leading-none ${inverted ? "text-app-primary-text" : "text-palette-navy"} ${compact ? "text-[22px]" : "text-[26px] max-[760px]:text-[23px] max-[430px]:text-[21px]"} max-[280px]:text-[18px]`}
+      >
         لغتي
-        <small>نتعلم ونلعب</small>
+        <small
+          className={`mt-[5px] font-semibold tracking-[0.02em] ${inverted ? "text-app-primary-text" : "text-text-muted"} ${compact ? "text-[10px]" : "text-[10px] max-[430px]:text-[9px]"} max-[280px]:hidden`}
+        >
+          نتعلم ونلعب
+        </small>
       </span>
     </Link>
   );
