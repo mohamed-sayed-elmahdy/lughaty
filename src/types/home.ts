@@ -1,8 +1,5 @@
 export type LearningBenefitIcon = "sparkles" | "trending" | "heart";
-export type LearningBenefitTone =
-  | "benefit-card--sky"
-  | "benefit-card--yellow"
-  | "benefit-card--orange";
+export type LearningBenefitTone = "sky" | "yellow" | "orange";
 
 export type LearningBenefit = {
   number: string;

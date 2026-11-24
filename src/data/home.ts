@@ -6,20 +6,20 @@ export const learningBenefits: LearningBenefit[] = [
     title: "منهج رسمي بطابع ممتع",
     description: "ألعاب وأنشطة فنية تحول مفاهيم المنهج السعودي الرسمي إلى تجربة تعلم بعيدة عن التلقين التقليدي",
     icon: "sparkles",
-    tone: "benefit-card--sky",
+    tone: "sky",
   },
   {
     number: "02",
     title: "خطوة وراء خطوة",
     description: "مراحل مرتبة تساعد الطفل على التعلم والتقدم بثقة وبدون استعجال",
     icon: "trending",
-    tone: "benefit-card--yellow",
+    tone: "yellow",
   },
   {
     number: "03",
     title: "متابعة أسهل",
     description: "مساحة لولي الأمر لمتابعة المنتجات والتقدم التعليمي في مكان واحد",
     icon: "heart",
-    tone: "benefit-card--orange",
+    tone: "orange",
   },
 ];
